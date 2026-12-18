@@ -117,7 +117,7 @@ body {
     margin: 0 auto;
     padding: 0 2rem;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
 }
 
@@ -717,6 +717,10 @@ section {
 
 /* ===== 响应式 ===== */
 @media (max-width: 768px) {
+    .nav-container {
+        justify-content: flex-end;
+    }
+
     .nav-links {
         position: fixed;
         top: 70px;
